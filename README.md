@@ -3,7 +3,7 @@
 20+ years building and shipping software. Still doing it.
 
 Currently building:
-- Clinical trials systems
+- Clinical trials systems (early-stage)
 - SharePoint / M365 products
 
 Company:
