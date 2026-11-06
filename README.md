@@ -9,8 +9,11 @@ Currently building:
 Company:
 https://zenpo.com
 
-Thinking, frameworks, and field notes:
+Thinking and frameworks:
 https://zenpo.ai
+
+Dev journals and engineering notes:
+https://spdeveloper.net
 
 ## What I work on
 
